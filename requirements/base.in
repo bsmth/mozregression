@@ -1,5 +1,6 @@
 --no-binary pyyaml
-PyInstaller==6.15.*
+PyInstaller==6.22.*; python_version >= '3.14'
+PyInstaller==6.15.*; python_version < '3.14'
 beautifulsoup4>=4.7.1
 charset-normalizer<3
 colorama>=0.4.1

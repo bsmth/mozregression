@@ -1,1 +1,4 @@
-PySide6==6.9.*
+# Python 3.14+ needs PySide6 6.11+, which needs macOS 14+ and glibc 2.34+.
+# Older Pythons stay on 6.9 so the release builds keep supporting older systems.
+PySide6==6.12.*; python_version >= '3.14'
+PySide6==6.9.*; python_version < '3.14'
